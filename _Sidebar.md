@@ -1,7 +1,7 @@
 ### Endless Sky Delta links
 **General Concept**
-* [GitHub-Policies](GitHub-Policies)
 * [Homepage](Home)
+* [GitHub-Policies](GitHub-Policies)
 
 ### The Following Links all go to the main Endless Sky wiki:
 **Gameplay**
