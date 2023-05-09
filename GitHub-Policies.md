@@ -1,13 +1,12 @@
 # Proposed GitHub Structure:
 
 **Endless-Sky-Delta (Repository)**
-* Mirror (this is the “master” branch that remains synced with Endless-Sky’s master)
-* * Main (this is our long-term stable branch that holds the changes we’ve agreed on)
-* * * Experimental (based on Main, this is the branch we collect everything into)
-* * * Temporary test branches as needed if we’ve got something so wild that it doesn’t even fit into experimental… Hopefully minimal need for these.
+* Main (this is our long-term stable branch that holds the changes we’ve agreed on)
+* * Experimental (based on Main, this is the branch we collect everything into)
+* * Temporary test branches as needed if we’ve got something so wild that it doesn’t even fit into experimental… Hopefully minimal need for these.
 
 ### Parity with Mainstream:
-It is expected that Mirror will be kept up to date and synchronized with Endless Sky’s master, and any changes to that are merged into main and experimental on a regular basis. The intent is that Main and Experimental are “everything in Master, with our own additions/changes on top.” In terms of conflicts, it is hoped that we can handle them constructively. That is to say that they don’t actually oppose or interfere with each other, they just happen to change the same area. If they are destructive conflicts, meaning they cannot coexist at all, then it is expected that generally our own changes will take precedence, but we will probably want to discuss it.
+It is expected that Main and Experimental will be kept up to date with Endless Sky’s master, and any changes are merged into main and experimental on a regular basis. The intent is that Main and Experimental are “everything in Master, with our own additions/changes on top.” In terms of conflicts, it is hoped that we can handle them constructively. That is to say that they don’t actually oppose or interfere with each other, they just happen to change the same area. If they are destructive conflicts, meaning they cannot coexist at all, then it is expected that generally our own changes will take precedence, but we will probably want to discuss it.
 
 Note: If someone knows of better or more  proper terminology for constructive or destructive conflicts, please comment them in and I will switch them.
 
