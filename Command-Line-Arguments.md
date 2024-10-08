@@ -9,6 +9,8 @@ On windows, this data can be redirected to a file using the `>` symbol at the en
 
 By default, the file will be created in the current working director or the directory that Endless Sky is running from, depending on how the command is run. The command can be used to specify an alternate directory if desired by specifying the full file path.
 
+### Table of Command Line Arguments:
+
 ```
 -s, --ships: prints a table of ship stats (just the base stats, not considering any stored outfits)."
         --sales: prints a table of ships with every 'shipyard' each appears in."
@@ -44,15 +46,20 @@ By default, the file will be created in the current working director or the dire
 ### Example Usage
 
 For a list of all base ships and only their built-in stats, use the following:
+
 `"Endless Sky.exe" -s > ships-base-stats.csv`
 
 For a list of all ships, including variants, and taking their outfits into account, then use the following:
+
 `"Endless Sky.exe" -s --loaded --variants > ships-all-withoutfits.csv`
 
 For a list of all engines, then use the following:
+
 `"Endless Sky.exe" -e > ESD-engines.csv`
 
 For a list of all engines being created on the desktop in Windows (remember to specify your user name in the following):
+
 "Endless Sky.exe" -e> "C:\Users\MyUserNameHere\Desktop\ESD-engines.csv"
+
 
 Please note that the file name (everything after the `>` ) can be set to anything. The above are merely ones that I use.
