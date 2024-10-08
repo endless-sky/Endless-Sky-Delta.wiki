@@ -1,5 +1,5 @@
 ## Endless Sky Command Line Arguments
-Endless Sky Delta and it's upstream have a wide range of command line arguments available to assist people in extracting information from the game. While all these arguments are available internally via the "help" section or by looking at the source within the "PrintData.cpp" file, I think it may improve the visiblity and usefulness of these arguments if they are available from the wiki in a somewhat more readable format.
+Endless Sky Delta and its upstream have a wide range of command line arguments available to assist people in extracting information from the game. While all these arguments are available internally via the "help" section or by looking at the source within the "PrintData.cpp" file, I think it may improve the visibility and usefulness of these arguments if they are available from the wiki in a somewhat more readable format.
 
 The following is an excerpt from PrintData.cpp's help function, with extraneous output related code omitted. Code aligned to the left are the basic arguments, with the indented lines following them being modifiers to them. Note that order is important. `-s --sales` is not the same thing as `--sales -s`, based on the explanations provided in the code.
 
