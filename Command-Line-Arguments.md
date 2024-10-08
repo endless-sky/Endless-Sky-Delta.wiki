@@ -51,7 +51,7 @@ For a list of all base ships and only their built-in stats, use the following:
 
 For a list of all ships, including variants, and taking their outfits into account, then use the following:
 
-`"Endless Sky.exe" -s --loaded --variants > ships-all-withoutfits.csv`
+`"Endless Sky.exe" -s --loaded --variants > ships-all-with-outfits.csv`
 
 For a list of all engines, then use the following:
 
@@ -59,7 +59,7 @@ For a list of all engines, then use the following:
 
 For a list of all engines being created on the desktop in Windows (remember to specify your user name in the following):
 
-"Endless Sky.exe" -e> "C:\Users\MyUserNameHere\Desktop\ESD-engines.csv"
+`"Endless Sky.exe" -e> "C:\Users\MyUserNameHere\Desktop\ESD-engines.csv"`
 
 
 Please note that the file name (everything after the `>` ) can be set to anything. The above are merely ones that I use.
