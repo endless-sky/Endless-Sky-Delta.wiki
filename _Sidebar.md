@@ -3,6 +3,9 @@
 * [Homepage](Home)
 * [GitHub-Policies](GitHub-Policies)
 
+**Useful References**
+* [Command Line Arguments](https://github.com/endless-sky/Endless-Sky-Delta/wiki/Command-Line-Arguments)
+
 ### The Following Links all go to the main Endless Sky wiki:
 **Gameplay**
 
