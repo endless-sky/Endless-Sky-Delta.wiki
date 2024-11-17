@@ -4,9 +4,10 @@
 * [GitHub-Policies](GitHub-Policies)
 
 **Useful References**
-* [Command Line Arguments](https://github.com/endless-sky/Endless-Sky-Delta/wiki/Command-Line-Arguments)
+* [Command Line Arguments](Command-Line-Arguments)
 
-### The Following Links all go to the main Endless Sky wiki:
+### The following links all go to the main Endless Sky wiki:
+
 **Gameplay**
 
 * [Player's manual](https://github.com/endless-sky/endless-sky/wiki/PlayersManual)
@@ -26,6 +27,7 @@
 * [Quality Checklist](https://github.com/endless-sky/endless-sky/wiki/QualityChecklist)
 * [Story Ideas](https://github.com/endless-sky/endless-sky/wiki/StoryIdeas)
 * [Donations](https://github.com/endless-sky/endless-sky/wiki/Donations)
+* [Development Vision](https://github.com/endless-sky/endless-sky/wiki/Endless-Sky's-Vision)
 
 **Creation**
 
@@ -49,17 +51,20 @@
 * [Creating text substitutions](https://github.com/endless-sky/endless-sky/wiki/CreatingSubstitutions)
 * [Editing interfaces](https://github.com/endless-sky/endless-sky/wiki/CreatingInterfaces)
 * [Player Conditions](https://github.com/endless-sky/endless-sky/wiki/Player-Conditions)
+* [Ship Personalities](https://github.com/endless-sky/endless-sky/wiki/ShipPersonalities)
+* [Location filters](https://github.com/endless-sky/endless-sky/wiki/LocationFilters)
+* [Sprite animation parameters](https://github.com/endless-sky/endless-sky/wiki/SpriteData)
 
 **Compiling or modifying the source code**
 
-* [Build instructions](https://github.com/endless-sky/endless-sky/wiki/BuildInstructions)
+* [Build instructions](https://github.com/endless-sky/endless-sky/blob/master/docs/readme-cmake.md)
 * [Contributing to the code](https://github.com/endless-sky/endless-sky/wiki/ContributingCode)
 * [C++ style guide](https://endless-sky.github.io/styleguide/styleguide.xml)
 
 **Descriptions of game engine technology**
 
 * [List of text replacements](https://github.com/endless-sky/endless-sky/wiki/CreatingMissions#text-replacements)
-* [List of reserved player conditions](https://github.com/endless-sky/endless-sky/wiki/Player-Conditions#reserved-conditions)
+* [List of reserved player conditions](https://github.com/endless-sky/endless-sky/wiki/Player-Conditions#reserved-conditions-autoconditions)
 * [Tricks for creating special blending modes](https://github.com/endless-sky/endless-sky/wiki/BlendingModes)
 * [Using frame tweening for smooth animations](https://github.com/endless-sky/endless-sky/wiki/AnimationTweening)
 * [Motion blur rendering using OpenGL shaders](https://github.com/endless-sky/endless-sky/wiki/MotionBlur)
